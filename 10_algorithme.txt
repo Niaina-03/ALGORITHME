@@ -1,0 +1,134 @@
+Algorithme Addition
+Variables
+   a, b, c : entier
+Début
+   Afficher "Algorithme Addition"
+   Afficher "Entrer le premier nombre : "
+   Lire a
+   Afficher "Entrer le deuxième nombre : "
+   Lire b
+   c ← a + b
+   Afficher "La somme est :", c
+Fin
+
+Algorithme Soustraction
+Variables
+   a, b, c : entier
+Début
+   Afficher "Algorithme Soustraction"
+   Afficher "Entrer le premier nombre : "
+   Lire a
+   Afficher "Entrer le deuxième nombre : "
+   Lire b
+   c ← a - b
+   Afficher "La différence est :", c
+Fin
+
+Algorithme Multiplication
+Variables
+   a, b, c : entier
+Début
+   Afficher "Algorithme Multiplication"
+   Afficher "Entrer le premier nombre : "
+   Lire a
+   Afficher "Entrer le deuxième nombre : "
+   Lire b
+   c ← a * b
+   Afficher "Le produit est :", c
+Fin
+
+Algorithme Division
+Variables
+   a, b : réel
+   c : réel
+Début
+   Afficher "Algorithme Division"
+   Afficher "Entrer le premier nombre : "
+   Lire a
+   Afficher "Entrer le deuxième nombre : "
+   Lire b
+   c ← a / b
+   Afficher "Le quotient est :", c
+Fin
+
+Algorithme Carré
+Variables
+   a, c : entier
+Début
+   Afficher "Algorithme Carré"
+   Afficher "Entrer le nombre : "
+   Lire a
+   c ← a * a
+   Afficher "Le carré est :", c
+Fin
+
+Algorithme Moyenne
+Variables
+   a, b, m : réel
+Début
+   Afficher "Algorithme Moyenne"
+   Afficher "Entrer le premier nombre : "
+   Lire a
+   Afficher "Entrer le deuxième nombre : "
+   Lire b
+   m ← (a + b) / 2
+   Afficher "La moyenne est :", m
+Fin
+
+Algorithme Somme3
+Variables
+   a, b, c, s : entier
+Début
+   Afficher "Algorithme Somme3"
+   Afficher "Entrer le premier nombre : "
+   Lire a
+   Afficher "Entrer le deuxième nombre : "
+   Lire b
+   Afficher "Entrer le troisième nombre : "
+   Lire c
+   s ← a + b + c
+   Afficher "La somme des trois nombres est :", s
+Fin
+
+Algorithme Produit3
+Variables
+   a, b, c, p : entier
+Début
+   Afficher "Algorithme Produit3"
+   Afficher "Entrer le premier nombre : "
+   Lire a
+   Afficher "Entrer le deuxième nombre : "
+   Lire b
+   Afficher "Entrer le troisième nombre : "
+   Lire c
+   p ← a * b * c
+   Afficher "Le produit des trois nombres est :", p
+Fin
+
+Algorithme Difference3
+Variables
+   a, b, c, d : entier
+Début
+   Afficher "Algorithme Difference3"
+   Afficher "Entrer le premier nombre : "
+   Lire a
+   Afficher "Entrer le deuxième nombre : "
+   Lire b
+   Afficher "Entrer le troisième nombre : "
+   Lire c
+   d ← a - b - c
+   Afficher "La différence des trois nombres est :", d
+Fin
+
+Algorithme CarreSomme
+Variables
+   a, b, c : entier
+Début
+   Afficher "Algorithme Carré de la somme"
+   Afficher "Entrer le premier nombre : "
+   Lire a
+   Afficher "Entrer le deuxième nombre : "
+   Lire b
+   c ← (a + b) * (a + b)
+   Afficher "Le carré de la somme est :", c
+Fin
